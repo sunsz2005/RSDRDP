@@ -1,0 +1,2 @@
+# Preserve the byte-level source fingerprints used by the experiment records.
+*.py -text

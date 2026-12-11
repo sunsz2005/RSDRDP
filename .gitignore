@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+experiment/results/
+experiment/HighSchool2013_*.csv.gz
+wedding/*.csv
+RSDRDP_IJCSE/*.pdf
+RSDRDP_IJCSE/tables/*.tex
